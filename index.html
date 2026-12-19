@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coastal Perks Guide — Jax Beach Dispensary Deals</title>
+  <style>
+    :root {
+      --ocean: #0b525b;
+      --ocean-deep: #06373e;
+      --seafoam: #e6f4f1;
+      --seafoam-border: #bfe0da;
+      --sand: #f6f4ef;
+      --card: #ffffff;
+      --ink: #162326;
+      --muted: #5c6d70;
+      --border: #e2e6e4;
+      --amber-bg: #fff4e0;
+      --amber-text: #9a5b00;
+      --radius: 16px;
+      --shadow: 0 4px 18px rgba(11, 82, 91, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--sand); color: var(--ink); line-height: 1.5; padding-bottom: 56px;
+    }
+    header {
+      background: linear-gradient(135deg, var(--ocean-deep) 0%, var(--ocean) 100%);
+      color: #fff; padding: 16px 18px; position: sticky; top: 0; z-index: 30;
+      box-shadow: 0 4px 16px rgba(6, 55, 62, 0.18);
+    }
+    .header-inner { max-width: 900px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { display: flex; flex-direction: column; }
+    .brand-title { font-size: 1.15rem; font-weight: 800; letter-spacing: -0.02em; }
+    .brand-sub { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.82; }
+    .header-actions { display: flex; align-items: center; gap: 8px; }
+    .pill-btn {
+      background: rgba(255, 255, 255, 0.14); color: #fff; border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 7px 13px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; cursor: pointer;
+    }
+    .pill-btn:hover { background: rgba(255, 255, 255, 0.24); }
+    main { max-width: 900px; margin: 0 auto; padding: 18px 16px 0; }
+    .drawer {
+      display: none; background: var(--seafoam); border: 1px solid var(--seafoam-border);
+      border-radius: var(--radius); padding: 16px; margin-bottom: 16px;
+    }
+    .drawer.open { display: block; }
+    .drawer-title { font-size: 0.9rem; font-weight: 700; color: var(--ocean-deep); }
+    .drawer-row { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+    .drawer-row input { flex: 1; min-width: 180px; padding: 10px 13px; border: 1px solid var(--seafoam-border); border-radius: 10px; font-size: 0.9rem; }
+    .btn-primary { background: var(--ocean); color: #fff; border: none; padding: 10px 16px; border-radius: 10px; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
+    .drawer-links { margin-top: 10px; display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.8rem; }
+    .drawer-links a { color: var(--ocean); font-weight: 600; text-decoration: none; }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .segmented { display: inline-flex; background: #e5e9e7; padding: 4px; border-radius: 12px; }
+    .segmented button { border: none; background: transparent; padding: 8px 15px; border-radius: 9px; font-size: 0.86rem; font-weight: 700; color: var(--muted); cursor: pointer; }
+    .segmented button.active { background: #fff; color: var(--ocean-deep); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); }
+    .right-controls { display: flex; gap: 8px; flex: 1; justify-content: flex-end; min-width: 240px; }
+    .search-input, select { padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border); background: #fff; font-size: 0.86rem; color: var(--ink); }
+    .search-input { flex: 1; max-width: 240px; }
+    .cats { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 10px; }
+    .cat-pill { white-space: nowrap; border: 1px solid var(--border); background: #fff; color: var(--muted); padding: 6px 12px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; cursor: pointer; }
+    .cat-pill.active { background: var(--ocean); border-color: var(--ocean); color: #fff; }
+    .status-line { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; font-size: 0.78rem; color: var(--muted); margin-bottom: 14px; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; box-shadow: var(--shadow); }
+    .card-head { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 8px; padding-bottom: 12px; margin-bottom: 12px; border-bottom: 1px solid #eff2f0; }
+    .store-name { font-size: 1.18rem; font-weight: 800; color: var(--ocean-deep); }
+    .store-addr { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+    .dir-link { padding: 6px 11px; border-radius: 999px; background: var(--seafoam); color: var(--ocean-deep); font-size: 0.78rem; font-weight: 700; text-decoration: none; }
+    .deal-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .deal { padding: 10px 12px; border-radius: 10px; background: #f9faf9; border: 1px solid #edf0ee; }
+    .deal-title { font-size: 0.92rem; font-weight: 600; color: var(--ink); }
+    .deal-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; font-size: 0.72rem; }
+    .badge { padding: 2px 8px; border-radius: 999px; font-weight: 700; background: var(--seafoam); color: var(--ocean-deep); }
+    .badge-soon { background: var(--amber-bg); color: var(--amber-text); }
+    .badge-muted { background: #ecefef; color: var(--muted); }
+    .table-wrap { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); overflow-x: auto; box-shadow: var(--shadow); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 14px 16px; border-bottom: 1px solid #eff2f0; }
+    th { background: var(--seafoam); color: var(--ocean-deep); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    tr:last-child td { border-bottom: none; }
+    .empty { text-align: center; padding: 36px 16px; color: var(--muted); background: var(--card); border-radius: var(--radius); border: 1px dashed var(--border); }
+    footer { max-width: 900px; margin: 28px auto 0; padding: 0 16px; font-size: 0.76rem; color: var(--muted); text-align: center; }
+    .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(80px); background: var(--ocean-deep); color: #fff; padding: 10px 18px; border-radius: 999px; font-size: 0.84rem; font-weight: 600; opacity: 0; transition: all 0.25s ease; z-index: 50; }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-title">Coastal Perks Guide</div>
+        <div class="brand-sub">Jacksonville Beach Area</div>
+      </div>
+      <div class="header-actions">
+        <button class="pill-btn" id="shareBtn">Share</button>
+        <button class="pill-btn" id="areaBtn">Change area</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="drawer" id="locationDrawer">
+      <div class="drawer-title">Find dispensaries in another area</div>
+      <div class="drawer-row">
+        <input type="text" id="zipInput" placeholder="Enter city, ZIP code, or state" value="32250" />
+        <button class="btn-primary" id="searchMapsBtn">Search in Maps</button>
+      </div>
+      <div class="drawer-links">
+        <a href="https://www.google.com/maps/search/dispensary+near+me" target="_blank" rel="noopener">Nearest to me in Maps</a>
+        <a href="https://knowthefactsmmj.com/mmtc/" target="_blank" rel="noopener">Florida's licensed dispensaries</a>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="segmented" role="tablist">
+        <button class="active" data-view="daily">Daily offers</button>
+        <button data-view="compare">Compare discounts</button>
+      </div>
+      <div class="right-controls">
+        <input type="search" class="search-input" id="searchInput" placeholder="Search deals (e.g. rosin, vape)..." />
+        <select id="storeFilter" aria-label="Filter by store">
+          <option value="ALL">All stores</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="cats" id="catBar">
+      <button class="cat-pill active" data-cat="all">All Deals</button>
+      <button class="cat-pill" data-cat="flower">Flower</button>
+      <button class="cat-pill" data-cat="vape">Vapes &amp; Carts</button>
+      <button class="cat-pill" data-cat="edible">Edibles</button>
+      <button class="cat-pill" data-cat="preroll">Pre-Rolls</button>
+      <button class="cat-pill" data-cat="concentrate">Concentrates</button>
+      <button class="cat-pill" data-cat="storewide">Storewide</button>
+    </div>
+
+    <div class="status-line">
+      <span id="countLabel">Loading deals...</span>
+      <span>Loaded from deals.json · Confirm terms in-store</span>
+    </div>
+
+    <div id="content"></div>
+  </main>
+
+  <footer>
+    Maps uses your location only if you allow it there; Coastal Perks doesn't collect or store it. Always verify licenses and current terms directly with the store.
+  </footer>
+
+  <div class="toast" id="toast">Link copied!</div>
+
+  <script>
+    let STORES = [];
+    let view = "daily";
+    let category = "all";
+    const TODAY = "2026-12-19";
+
+    const storeFilter = document.getElementById("storeFilter");
+    const searchInput = document.getElementById("searchInput");
+    const content = document.getElementById("content");
+    const countLabel = document.getElementById("countLabel");
+    const catBar = document.getElementById("catBar");
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 2000);
+    }
+
+    async function loadDeals() {
+      try {
+        const res = await fetch(`./deals.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("Failed to fetch deals.json");
+        STORES = await res.json();
+        storeFilter.innerHTML = '<option value="ALL">All stores</option>';
+        STORES.forEach(s => {
+          const o = document.createElement("option");
+          o.value = s.name;
+          o.textContent = s.name;
+          storeFilter.appendChild(o);
+        });
+        render();
+      } catch (err) {
+        countLabel.textContent = "Could not load deals.json";
+        content.innerHTML = '<div class="empty">Unable to load deals right now. Make sure deals.json is in the same folder.</div>';
+      }
+    }
+
+    function render() {
+      const selected = storeFilter.value;
+      const q = searchInput.value.trim().toLowerCase();
+      const filteredStores = selected === "ALL" ? STORES : STORES.filter(s => s.name === selected);
+
+      if (view === "compare") {
+        catBar.style.display = "none";
+        searchInput.style.display = "none";
+        countLabel.textContent = `Comparing ${filteredStores.length} dispensaries`;
+        content.innerHTML = `
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Dispensary</th><th>Veteran Discount</th><th>Senior Discount</th></tr>
+              </thead>
+              <tbody>
+                ${filteredStores.map(s => `
+                  <tr>
+                    <td><div class="store-name" style="font-size:1rem;">${s.name}</div><div class="store-addr">${s.address}</div></td>
+                    <td>${s.veteran}</td>
+                    <td>${s.senior}</td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>`;
+        return;
+      }
+
+      catBar.style.display = "flex";
+      searchInput.style.display = "block";
+
+      let totalDeals = 0;
+      const cards = filteredStores.map(s => {
+        const deals = s.deals.filter(d => {
+          const matchCat = category === "all" || (d.cat && d.cat.includes(category));
+          const matchText = !q || d.title.toLowerCase().includes(q) || s.name.toLowerCase().includes(q);
+          return matchCat && matchText;
+        });
+        if (!deals.length) return "";
+        totalDeals += deals.length;
+        const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name + " " + s.address)}`;
+        return `
+          <section class="card">
+            <div class="card-head">
+              <div>
+                <div class="store-name">${s.name}</div>
+                <div class="store-addr">${s.address}</div>
+              </div>
+              <a class="dir-link" href="${mapsUrl}" target="_blank" rel="noopener">Directions &rarr;</a>
+            </div>
+            <ul class="deal-list">
+              ${deals.map(d => {
+                const isToday = d.ends === TODAY;
+                const endLabel = isToday ? "Ends today" : (d.ends ? `Ends ${d.ends}` : "End date unknown");
+                return `
+                  <li class="deal">
+                    <div class="deal-title">${d.title}</div>
+                    <div class="deal-tags">
+                      <span class="badge">${d.source}</span>
+                      <span class="badge ${isToday ? "badge-soon" : "badge-muted"}">${endLabel}</span>
+                    </div>
+                  </li>`;
+              }).join("")}
+            </ul>
+          </section>`;
+      }).filter(Boolean);
+
+      countLabel.textContent = `Showing ${totalDeals} deal${totalDeals === 1 ? "" : "s"} across ${cards.length} store${cards.length === 1 ? "" : "s"}`;
+      content.innerHTML = cards.length
+        ? `<div class="grid">${cards.join("")}</div>`
+        : `<div class="empty">No deals match your search. Try clearing your filter or switching categories.</div>`;
+    }
+
+    document.querySelectorAll(".segmented button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".segmented button").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        view = btn.dataset.view;
+        render();
+      });
+    });
+
+    document.querySelectorAll(".cat-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".cat-pill").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        category = btn.dataset.cat;
+        render();
+      });
+    });
+
+    storeFilter.addEventListener("change", render);
+    searchInput.addEventListener("input", render);
+    document.getElementById("areaBtn").addEventListener("click", () => {
+      document.getElementById("locationDrawer").classList.toggle("open");
+    });
+    document.getElementById("searchMapsBtn").addEventListener("click", () => {
+      const q = document.getElementById("zipInput").value.trim() || "Jacksonville Beach, FL";
+      window.open(`https://www.google.com/maps/search/dispensaries+in+${encodeURIComponent(q)}`, "_blank", "noopener");
+    });
+    document.getElementById("shareBtn").addEventListener("click", async () => {
+      const url = window.location.href;
+      if (navigator.share) {
+        try { await navigator.share({ title: "Coastal Perks Guide", url }); return; } catch {}
+      }
+      try { await navigator.clipboard.writeText(url); showToast("Link copied to clipboard!"); }
+      catch { showToast("Copy the URL from your address bar"); }
+    });
+
+    loadDeals();
+  </script>
+</body>
+</html>
