@@ -235,16 +235,9 @@
           <section class="card">
             <div class="card-head">
               <div>
-       <div style="display:flex; gap:6px; flex-wrap:wrap;">
-  ${s.website ? `<a class="dir-link" href="${s.website}" target="_blank" rel="noopener">Website</a>` : ""}
-  <a class="dir-link" href="${mapsUrl}" target="_blank" rel="noopener">Directions &rarr;</a>
-</div>  return `
-                  <li class="deal">
-                    <div class="deal-title">${d.title}</div>
-                    <div class="deal-tags">
-                      <span class="badge">${d.source}</span>
-                      <span class="badge ${isToday ? "badge-soon" : "badge-muted"}">${endLabel}</span>
-                    </div>
+   <div style="display:flex; gap:6px; flex-wrap:wrap;">
+  ${s.website ? `<a class="btn-primary" style="padding:6px 12px; border-radius:999px; text-decoration:none; font-size:0.78rem;" href="${s.website}" target="_blank" rel="noopener">Website &rarr;</a>` : ""}
+</div>
                   </li>`;
               }).join("")}
             </ul>
