@@ -1,0 +1,120 @@
+[
+  {
+    "name": "Trulieve",
+    "address": "102 6th Ave N, Jacksonville Beach, FL 32250",
+    "veteran": "Verify in-store",
+    "senior": "Verify in-store",
+    "deals": [
+      { "title": "Select edibles · 2 for $25", "source": "Store source", "ends": "2026-12-19", "cat": ["edible"] },
+      { "title": "FREE Sunshine Cannabis Tie-Dye Bag when you spend $50", "source": "Third-party", "ends": "", "cat": ["storewide"] },
+      { "title": "Momenta Tonic 2 for $20", "source": "Third-party", "ends": "2026-12-19", "cat": ["edible"] },
+      { "title": "RollOne Multi Pack Pre-Roll $15", "source": "Third-party", "ends": "2026-12-19", "cat": ["preroll"] },
+      { "title": "3.5g Flower for $17.50", "source": "Third-party", "ends": "2026-12-19", "cat": ["flower"] },
+      { "title": "3 for $75 — 1g Wax, Shatter, Crumble, RollOne or Colors 1g Vape Carts", "source": "Third-party", "ends": "2026-12-19", "cat": ["concentrate", "vape"] },
+      { "title": "1g TruPODs 1 for $35 or 2 for $60; 1g CDT TruPODs 1 for $40 or 2 for $70", "source": "Third-party", "ends": "2026-12-19", "cat": ["vape"] }
+    ]
+  },
+  {
+    "name": "Sunburn",
+    "address": "308 3rd St S, Jacksonville Beach, FL 32250",
+    "veteran": "20% off (incl. spouses)",
+    "senior": "20% off (55+)",
+    "deals": [
+      { "title": "Storewide · 40% off", "source": "Store source", "ends": "", "cat": ["storewide"] },
+      { "title": "General Admission Chews now $7", "source": "Third-party", "ends": "", "cat": ["edible"] },
+      { "title": "Patients Receiving SSI Get 20% Off Every Visit", "source": "Third-party", "ends": "Ongoing", "cat": ["storewide"] },
+      { "title": "Patients 55+ Get 20% Off Your Purchase", "source": "Third-party", "ends": "Ongoing", "cat": ["storewide"] },
+      { "title": "Military Spouses Get 20% Off Everyday", "source": "Third-party", "ends": "Ongoing", "cat": ["storewide"] }
+    ]
+  },
+  {
+    "name": "AYR",
+    "address": "1222 3rd St S, Jacksonville Beach, FL 32250",
+    "veteran": "Verify in-store",
+    "senior": "Verify in-store",
+    "deals": [
+      { "title": "RSO 1g syringes $20", "source": "Third-party", "ends": "2026-12-19", "cat": ["concentrate"] },
+      { "title": "4 edibles for $35", "source": "Third-party", "ends": "2026-12-19", "cat": ["edible"] },
+      { "title": "Santa's Bag: select vape for $5", "source": "Third-party", "ends": "2026-12-19", "cat": ["vape"] },
+      { "title": "Headband Entourage 1g vape for $19.50", "source": "Third-party", "ends": "2026-12-19", "cat": ["vape"] },
+      { "title": "2 for $60 Later Days 1g All-in-One", "source": "Third-party", "ends": "", "cat": ["vape"] },
+      { "title": "Kynd 1oz flower bags $120", "source": "Third-party", "ends": "", "cat": ["flower"] },
+      { "title": "$60 Later Days 14g Whole Flower", "source": "Third-party", "ends": "", "cat": ["flower"] }
+    ]
+  },
+  {
+    "name": "Sanctuary",
+    "address": "11450 Beach Blvd, Jacksonville, FL 32246",
+    "veteran": "Verify in-store",
+    "senior": "Verify in-store",
+    "deals": [
+      { "title": "Signature Flower 2 for $45", "source": "Third-party", "ends": "", "cat": ["flower"] },
+      { "title": "1/2 Oz Ground Flower $25", "source": "Third-party", "ends": "", "cat": ["flower"] },
+      { "title": "Free 3.5g Naturals flower with $100 spend", "source": "Third-party", "ends": "2026-12-20", "cat": ["flower"] },
+      { "title": "12 1g pre-rolls for $26 with $60 spend", "source": "Third-party", "ends": "2026-12-20", "cat": ["preroll"] },
+      { "title": "100mg Edibles 3 for $40", "source": "Third-party", "ends": "", "cat": ["edible"] },
+      { "title": "2g Live Rosin Thumbprint 25% Off", "source": "Third-party", "ends": "", "cat": ["concentrate"] }
+    ]
+  },
+  {
+    "name": "Sunnyside",
+    "address": "1161 Beach Blvd, Jacksonville Beach, FL 32250",
+    "veteran": "Verify in-store",
+    "senior": "Verify in-store",
+    "deals": [
+      { "title": "Supply Shake 20% off 1, 25% off 2+", "source": "Third-party", "ends": "2026-12-19", "cat": ["flower"] },
+      { "title": "$17 Supply 8ths and Select Cresco 8ths", "source": "Third-party", "ends": "", "cat": ["flower"] },
+      { "title": "1 for $45 or 2 for $78 Cresco LLR 1g All-In-Ones", "source": "Third-party", "ends": "", "cat": ["vape"] },
+      { "title": "Chews & mints 1 for $18, 4 for $58, or 8 for $98", "source": "Third-party", "ends": "", "cat": ["edible"] },
+      { "title": "50% off 1 or 55% off 2+ Supply syringes", "source": "Third-party", "ends": "", "cat": ["concentrate"] }
+    ]
+  },
+  {
+    "name": "MÜV",
+    "address": "1198 Beach Blvd, Suite 5, Jacksonville Beach, FL 32250",
+    "veteran": "Verify in-store",
+    "senior": "Verify in-store",
+    "deals": [
+      { "title": "Up to 50% off storewide Dec 22", "source": "Third-party", "ends": "2026-12-22", "cat": ["storewide"] },
+      { "title": "40% OFF or 50% OFF $150+ Spend", "source": "Third-party", "ends": "2026-12-20", "cat": ["storewide"] },
+      { "title": "50% OFF 2 or More Select 1g & 2g Vapes", "source": "Third-party", "ends": "2026-12-20", "cat": ["vape"] },
+      { "title": "55% OFF 3 or More Soft Chews", "source": "Third-party", "ends": "2026-12-20", "cat": ["edible"] },
+      { "title": "50% OFF 1 Extracts, 60% OFF 2+", "source": "Third-party", "ends": "2026-12-20", "cat": ["concentrate"] }
+    ]
+  },
+  {
+    "name": "Curaleaf",
+    "address": "13799 Beach Blvd, Jacksonville, FL 32224",
+    "veteran": "Verify in-store",
+    "senior": "Verify in-store",
+    "deals": [
+      { "title": "40% off Live Rosin", "source": "Third-party", "ends": "2026-12-19", "cat": ["concentrate"] },
+      { "title": "1g Distillate $25 / 0.5g $15", "source": "Third-party", "ends": "2026-12-19", "cat": ["concentrate", "vape"] },
+      { "title": "50% OFF STOREWIDE! Exclusions Apply.", "source": "Third-party", "ends": "", "cat": ["storewide"] },
+      { "title": "All Edibles 55% Off", "source": "Third-party", "ends": "", "cat": ["edible"] }
+    ]
+  },
+  {
+    "name": "FLUENT",
+    "address": "763 Atlantic Blvd, Atlantic Beach, FL 32233",
+    "veteran": "Verify in-store",
+    "senior": "Verify in-store",
+    "deals": [
+      { "title": "Select products · 40% off", "source": "Store source", "ends": "2026-12-24", "cat": ["storewide"] },
+      { "title": "Merch & accessories 75% off", "source": "Third-party", "ends": "2026-12-19", "cat": ["storewide"] },
+      { "title": "Up to 60% off storewide", "source": "Third-party", "ends": "2026-12-19", "cat": ["storewide"] }
+    ]
+  },
+  {
+    "name": "INSA",
+    "address": "10051 Skinner Lake Dr, Jacksonville, FL 32246",
+    "veteran": "Verify in-store",
+    "senior": "Verify in-store",
+    "deals": [
+      { "title": "Doorbuster 3.5g flower from $15", "source": "Third-party", "ends": "2026-12-19", "cat": ["flower"] },
+      { "title": "1g Carts — 2 for $44", "source": "Third-party", "ends": "", "cat": ["vape"] },
+      { "title": "Flower — 60% Off", "source": "Third-party", "ends": "", "cat": ["flower"] },
+      { "title": "1g Pre-Rolls — 3 for $25", "source": "Third-party", "ends": "", "cat": ["preroll"] }
+    ]
+  }
+]
