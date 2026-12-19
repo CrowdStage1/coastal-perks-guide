@@ -235,16 +235,10 @@
           <section class="card">
             <div class="card-head">
               <div>
-                <div class="store-name">${s.name}</div>
-                <div class="store-addr">${s.address}</div>
-              </div>
-<div style="display:flex; gap:6px; flex-wrap:wrap;">
+   <div style="display:flex; gap:6px; flex-wrap:wrap;">
   ${s.website ? `<a class="dir-link" href="${s.website}" target="_blank" rel="noopener">Website</a>` : ""}
   <a class="dir-link" href="${mapsUrl}" target="_blank" rel="noopener">Directions &rarr;</a>
-</div>
-              ${deals.map(d => {
-                const isToday = d.ends === TODAY;
-                const endLabel = isToday ? "Ends today" : (d.ends ? `Ends ${d.ends}` : "End date unknown");
+</div>;
                 return `
                   <li class="deal">
                     <div class="deal-title">${d.title}</div>
