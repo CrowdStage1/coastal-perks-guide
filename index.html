@@ -238,11 +238,10 @@
                 <div class="store-name">${s.name}</div>
                 <div class="store-addr">${s.address}</div>
               </div>
-              <<div style="display:flex; gap:6px; flex-wrap:wrap;">
+<div style="display:flex; gap:6px; flex-wrap:wrap;">
   ${s.website ? `<a class="dir-link" href="${s.website}" target="_blank" rel="noopener">Website</a>` : ""}
   <a class="dir-link" href="${mapsUrl}" target="_blank" rel="noopener">Directions &rarr;</a>
-</div>a class="dir-link" href="${mapsUrl}" target="_blank" rel="noopener">Directions &rarr;</a>
-            </div>
+</div>>
             <ul class="deal-list">
               ${deals.map(d => {
                 const isToday = d.ends === TODAY;
