@@ -235,9 +235,25 @@
           <section class="card">
             <div class="card-head">
               <div>
-   <div style="display:flex; gap:6px; flex-wrap:wrap;">
-  ${s.website ? `<a class="btn-primary" style="padding:6px 12px; border-radius:999px; text-decoration:none; font-size:0.78rem;" href="${s.website}" target="_blank" rel="noopener">Website &rarr;</a>` : ""}
-</div>
+                <div class="store-name">${s.name}</div>
+                <div class="store-addr">${s.address}</div>
+              </div>
+              <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                ${s.website ? `<a class="btn-primary" style="padding:6px 12px; border-radius:999px; text-decoration:none; font-size:0.78rem;" href="${s.website}" target="_blank" rel="noopener">Website &rarr;</a>` : ""}
+                <a class="dir-link" href="${mapsUrl}" target="_blank" rel="noopener">Directions &rarr;</a>
+              </div>
+            </div>
+            <ul class="deal-list">
+              ${deals.map(d => {
+                const isToday = d.ends === TODAY;
+                const endLabel = isToday ? "Ends today" : (d.ends ? `Ends ${d.ends}` : "End date unknown");
+                return `
+                  <li class="deal">
+                    <div class="deal-title">${d.title}</div>
+                    <div class="deal-tags">
+                      <span class="badge">${d.source}</span>
+                      <span class="badge ${isToday ? "badge-soon" : "badge-muted"}">${endLabel}</span>
+                    </div>
                   </li>`;
               }).join("")}
             </ul>
