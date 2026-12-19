@@ -241,8 +241,7 @@
 <div style="display:flex; gap:6px; flex-wrap:wrap;">
   ${s.website ? `<a class="dir-link" href="${s.website}" target="_blank" rel="noopener">Website</a>` : ""}
   <a class="dir-link" href="${mapsUrl}" target="_blank" rel="noopener">Directions &rarr;</a>
-</div>>
-            <ul class="deal-list">
+</div>
               ${deals.map(d => {
                 const isToday = d.ends === TODAY;
                 const endLabel = isToday ? "Ends today" : (d.ends ? `Ends ${d.ends}` : "End date unknown");
